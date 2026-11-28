@@ -1,7 +1,7 @@
 # Hi there!
 
-- 👋 I’m Aris, a Research Associate in Machine Learning at the University of Cambridge: [Precision Breast Cancer Institute](https://crukcambridgecentre.org.uk/research/programmes/breast-cancer/pbci) | Department of Oncology.
-- 👀 I’m using statistical and machine learning methodologies to analyse multimodal cancer data.
+- 👋 I’m Aris, an Assistant Research Professor in Multimodal AI for Breast Cancer at the University of Cambridge: [Precision Breast Cancer Institute](https://crukcambridgecentre.org.uk/research/programmes/breast-cancer/pbci) | Department of Oncology.
+- 👀 I’m using statistical and machine learning methodologies to analyse multimodal (clinical, multi-omic, imaging) data to predict response, survival and relapse in Breast Cancer.
 - 📝 Here is <a href="https://github.com/sionaris/sionaris/raw/main/CV_sionakidis.pdf" target="_blank">my CV</a>
 - 🌐 Here is my profile in other media:
   <!--- - [Personal webpage](https://www.ed.ac.uk/profile/aristeidis-sionakidis) -->
